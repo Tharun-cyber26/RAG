@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "name": "Butter Chicken",
+    "description": "Tender chicken cooked in a rich, creamy tomato sauce.",
+    "price": "₹350",
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=800&q=80",
+    "ingredients": [
+      "Chicken",
+      "Yogurt",
+      "Tomato Puree",
+      "Cream",
+      "Butter",
+      "Spices (Garam Masala, Cumin, Coriander)"
+    ],
+    "instructions": "Marinate chicken in yogurt and spices. Grill the chicken. Prepare the sauce with butter, tomato puree, and cream. Simmer chicken in sauce."
+  },
+  {
+    "id": 2,
+    "name": "Paneer Tikka Masala",
+    "description": "Grilled paneer cubes simmering in a spicy, aromatic gravy.",
+    "price": "₹300",
+    "image": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=800&q=80",
+    "ingredients": [
+      "Paneer",
+      "Yogurt",
+      "Onions",
+      "Tomatoes",
+      "Ginger Garlic Paste",
+      "Spices"
+    ],
+    "instructions": "Marinate paneer cubes. Grill or pan-fry them. Sauté onions and tomatoes with spices. Add paneer to the gravy and simmer."
+  },
+  {
+    "id": 3,
+    "name": "Chicken Biryani",
+    "description": "Aromatic basmati rice cooked with spiced chicken and herbs.",
+    "price": "₹400",
+    "image": "https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80",
+    "ingredients": [
+      "Basmati Rice",
+      "Chicken",
+      "Onions",
+      "Yogurt",
+      "Saffron",
+      "Whole Spices"
+    ],
+    "instructions": "Marinate chicken. Par-boil rice with whole spices. Layer chicken and rice in a pot. Cook on low heat (dum) until done."
+  },
+  {
+    "id": 4,
+    "name": "Masala Dosa",
+    "description": "Crispy fermented crepe stuffed with spiced potato filling.",
+    "price": "₹150",
+    "image": "https://images.unsplash.com/photo-1589301760014-d92964831918?auto=format&fit=crop&w=800&q=80",
+    "ingredients": [
+      "Rice Batter",
+      "Potatoes",
+      "Onions",
+      "Mustard Seeds",
+      "Turmeric"
+    ],
+    "instructions": "Prepare potato masala with boiled potatoes and spices. Spread batter on a hot griddle to make a thin crepe. Fill with masala and fold."
+  },
+  {
+    "id": 5,
+    "name": "Gulab Jamun",
+    "description": "Soft milk-solid balls soaked in rose-scented sugar syrup.",
+    "price": "₹100",
+    "image": "https://images.unsplash.com/photo-1589955791915-7b2c486e0255?auto=format&fit=crop&w=800&q=80",
+    "ingredients": [
+      "Khoya (Milk Solids)",
+      "Flour",
+      "Sugar",
+      "Rose Water",
+      "Cardamom"
+    ],
+    "instructions": "Knead khoya and flour into a dough. Shape into balls and deep fry. Soak in warm sugar syrup."
+  }
+]
